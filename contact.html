@@ -1,0 +1,632 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <title>Contacto | STOKLOSA BAU</title>
+
+    <!-- ESTILOS ORIGINALES -->
+    <link href="css/plugins/plugins.css" rel="stylesheet">
+    <link href="linearicons/fonts.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+    <!-- IDENTIDAD VISUAL STOKLOSA BAU -->
+    <style>
+        :root {
+            --bau-dark: #192D3B;
+            --bau-blue: #285B70;
+            --bau-gold: #C49A46;
+            --bau-gold-light: #D8B66C;
+            --bau-light: #E7EEF2;
+            --bau-card: #F5F1E8;
+            --bau-text: #596773;
+        }
+
+        /* PORTADA DE CONTACTO */
+        .contact-hero {
+            background: linear-gradient(130deg, #142634, #285B70);
+            padding: 85px 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-hero h1 {
+            color: #FFFFFF;
+            font-size: 40px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .contact-hero h1 span {
+            color: var(--bau-gold-light);
+        }
+
+        .contact-hero p {
+            color: #E5EBEF;
+            font-size: 17px;
+            line-height: 1.8;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        /* NOMBRE DESTACADO DE LA EMPRESA */
+        .contact-eyebrow {
+            display: inline-block;
+            color: var(--bau-gold-light);
+            letter-spacing: 4px;
+            font-size: 26px;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--bau-gold);
+            text-shadow: 0 2px 8px rgba(0,0,0,.15);
+        }
+
+        /* SECCION PRINCIPAL */
+        .contact-section {
+            background: var(--bau-light);
+            padding: 85px 20px;
+        }
+
+        .contact-section-title {
+            color: var(--bau-dark);
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .contact-description {
+            color: var(--bau-text);
+            line-height: 1.9;
+            font-size: 15px;
+        }
+
+        /* TARJETA INFORMATIVA */
+        .contact-info-card {
+            background: var(--bau-dark);
+            border-radius: 9px;
+            padding: 35px 28px;
+            color: #FFFFFF;
+            height: 100%;
+        }
+
+        .contact-info-card h3 {
+            color: var(--bau-gold-light);
+            font-size: 23px;
+            margin-bottom: 20px;
+        }
+
+        .contact-info-card p {
+            color: #E5EBEF;
+            line-height: 1.9;
+        }
+
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-top: 24px;
+        }
+
+        .contact-info-icon {
+            width: 43px;
+            height: 43px;
+            min-width: 43px;
+            background: var(--bau-blue);
+            border: 1px solid var(--bau-gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+        }
+
+        .contact-info-icon i {
+            color: var(--bau-gold-light);
+            font-size: 18px;
+        }
+
+        .contact-info-item h4 {
+            color: #FFFFFF;
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        .contact-info-item p {
+            color: #D6E0E6;
+            font-size: 13px;
+            margin-bottom: 0;
+        }
+
+        /* FORMULARIO */
+        .contact-form-card {
+            background: var(--bau-card);
+            border: 1px solid #E4DFD4;
+            border-radius: 9px;
+            padding: 38px 30px;
+            box-shadow: 0 8px 28px rgba(25,45,59,.08);
+            height: 100%;
+        }
+
+        .contact-form-card h3 {
+            color: var(--bau-dark);
+            font-size: 25px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .contact-form-card > p {
+            color: var(--bau-text);
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 28px;
+        }
+
+        .contact-field {
+            margin-bottom: 20px;
+        }
+
+        .contact-field label {
+            display: block;
+            color: var(--bau-dark);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .contact-field input,
+        .contact-field textarea {
+            width: 100%;
+            padding: 13px 15px;
+            background: #FFFFFF;
+            border: 1px solid #D9DFE3;
+            border-radius: 5px;
+            color: var(--bau-dark);
+            font-size: 14px;
+            outline: none;
+            transition: border-color .3s ease;
+        }
+
+        .contact-field input:focus,
+        .contact-field textarea:focus {
+            border-color: var(--bau-blue);
+        }
+
+        .contact-field textarea {
+            min-height: 145px;
+            resize: vertical;
+        }
+
+        .contact-submit {
+            display: inline-block;
+            background: var(--bau-gold);
+            color: var(--bau-dark);
+            border: 1px solid var(--bau-gold);
+            border-radius: 4px;
+            padding: 14px 28px;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all .3s ease;
+        }
+
+        .contact-submit:hover {
+            background: var(--bau-gold-light);
+            transform: translateY(-2px);
+        }
+
+        /* AVISO DEL FORMULARIO */
+        .contact-note {
+            font-size: 12px;
+            color: var(--bau-text);
+            line-height: 1.7;
+            margin-top: 16px;
+        }
+
+        /* PIE DE PAGINA */
+        .contact-footer {
+            background: #101E28;
+            padding: 35px 20px;
+            color: #D6E0E6;
+        }
+
+        .contact-footer h4 {
+            color: var(--bau-gold-light);
+            font-weight: 700;
+        }
+
+        .contact-footer p {
+            color: #D6E0E6;
+            margin-bottom: 0;
+        }
+
+        .contact-footer a {
+            color: #FFFFFF;
+            margin-left: 12px;
+            transition: color .3s ease;
+        }
+
+        .contact-footer a:hover {
+            color: var(--bau-gold-light);
+        }
+
+        /* ADAPTACION A MOVILES */
+        @media (max-width: 767px) {
+
+            .contact-hero {
+                padding: 65px 20px;
+            }
+
+            .contact-hero h1 {
+                font-size: 30px;
+            }
+
+            .contact-eyebrow {
+                font-size: 20px;
+                letter-spacing: 3px;
+            }
+
+            .contact-section {
+                padding: 60px 15px;
+            }
+
+            .contact-form-card {
+                padding: 28px 20px;
+                margin-top: 25px;
+            }
+
+            .contact-footer {
+                text-align: center;
+            }
+
+            .contact-footer a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div id="preloader-inner"></div>
+    </div>
+
+    <!-- CABECERA MOVIL -->
+    <header class="mobile-header">
+        <div class="clearfix container">
+            <div class="float-right">
+                <button class="menu-button">
+                    <i class="icon-menu"></i> Menú
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-wrapper">
+        <div class="page-content">
+
+            <!-- MENU LATERAL -->
+            <aside class="left-nav visible-desktop">
+
+                <div class="nav-container">
+                    <div class="nav-parent">
+
+                        <!-- LOGOTIPO -->
+                        <div class="row-brand text-center">
+                            <a href="index.html">
+                                <img src="images/logo.jpg"
+                                     alt="Logotipo de STOKLOSA BAU"
+                                     class="brand-logo">
+                            </a>
+                        </div>
+
+                        <!-- NAVEGACION -->
+                        <div class="row-navbar">
+                            <ul class="list-unstyled verticle-nav">
+
+                                <li>
+                                    <a href="index.html">Inicio</a>
+                                </li>
+
+                                <li>
+                                    <a href="about.html">Empresa</a>
+                                </li>
+
+                                <li>
+                                    <a href="portfolio.html">Servicios</a>
+                                </li>
+
+                                <li>
+                                    <a href="contact.html" class="active">Contacto</a>
+                                </li>
+
+                            </ul>
+                        </div>
+
+                        <!-- REDES SOCIALES -->
+                        <div class="row-social text-center">
+                            <ul class="list-inline">
+
+                                <li class="list-inline-item">
+                                    <a href="#" aria-label="Facebook">
+                                        <i class="fa fa-facebook"></i>
+                                    </a>
+                                </li>
+
+                                <li class="list-inline-item">
+                                    <a href="#" aria-label="Instagram">
+                                        <i class="fa fa-instagram"></i>
+                                    </a>
+                                </li>
+
+                                <li class="list-inline-item">
+                                    <a href="#" aria-label="LinkedIn">
+                                        <i class="fa fa-linkedin"></i>
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+            </aside>
+
+            <!-- CONTENIDO PRINCIPAL -->
+            <main class="main-content">
+
+                <!-- PORTADA DE CONTACTO -->
+                <section class="contact-hero">
+
+                    <div class="contact-eyebrow">
+                        STOKLOSA BAU
+                    </div>
+
+                    <h1>
+                        Estamos aquí
+                        <span>para ayudarte.</span>
+                    </h1>
+
+                    <p>
+                        ¿Tienes un proyecto o deseas información
+                        sobre nuestros servicios? Envíanos tu consulta.
+                    </p>
+
+                </section>
+
+                <!-- SECCION DE CONTACTO -->
+                <section class="contact-section">
+
+                    <div class="container">
+
+                        <div class="row">
+
+                            <!-- INFORMACION -->
+                            <div class="col-lg-5 mb40">
+
+                                <div class="contact-info-card">
+
+                                    <h3>
+                                        Contacta con STOKLOSA BAU
+                                    </h3>
+
+                                    <p>
+                                        Estamos disponibles para recibir
+                                        consultas relacionadas con nuestros
+                                        trabajos y servicios.
+                                    </p>
+
+                                    <div class="contact-info-item">
+
+                                        <div class="contact-info-icon">
+                                            <i class="fa fa-wrench"></i>
+                                        </div>
+
+                                        <div>
+                                            <h4>Nuestros servicios</h4>
+                                            <p>
+                                                Calefacción, instalaciones
+                                                sanitarias, pisos y pintura.
+                                            </p>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="contact-info-item">
+
+                                        <div class="contact-info-icon">
+                                            <i class="fa fa-envelope"></i>
+                                        </div>
+
+                                        <div>
+                                            <h4>Consultas</h4>
+                                            <p>
+                                                Utiliza el formulario para
+                                                enviarnos tu consulta.
+                                            </p>
+                                        </div>
+
+                                    </div>
+
+                                    <div class="contact-info-item">
+
+                                        <div class="contact-info-icon">
+                                            <i class="fa fa-comments"></i>
+                                        </div>
+
+                                        <div>
+                                            <h4>Atención personalizada</h4>
+                                            <p>
+                                                Cuéntanos qué necesitas
+                                                y qué trabajo deseas realizar.
+                                            </p>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- FORMULARIO -->
+                            <div class="col-lg-7 mb40">
+
+                                <div class="contact-form-card">
+
+                                    <h3>
+                                        Envíanos tu consulta
+                                    </h3>
+
+                                    <p>
+                                        Completa los siguientes campos
+                                        para preparar tu consulta.
+                                    </p>
+
+                                    <form action="#" method="post">
+
+                                        <div class="contact-field">
+
+                                            <label for="contact-name">
+                                                Nombre completo
+                                            </label>
+
+                                            <input type="text"
+                                                   id="contact-name"
+                                                   name="sendername"
+                                                   placeholder="Escribe tu nombre"
+                                                   autocomplete="name"
+                                                   required>
+
+                                        </div>
+
+                                        <div class="contact-field">
+
+                                            <label for="contact-email">
+                                                Correo electrónico
+                                            </label>
+
+                                            <input type="email"
+                                                   id="contact-email"
+                                                   name="emailaddress"
+                                                   placeholder="tu@email.com"
+                                                   autocomplete="email"
+                                                   required>
+
+                                        </div>
+
+                                        <div class="contact-field">
+
+                                            <label for="contact-subject">
+                                                Asunto
+                                            </label>
+
+                                            <input type="text"
+                                                   id="contact-subject"
+                                                   name="sendersubject"
+                                                   placeholder="Motivo de tu consulta"
+                                                   required>
+
+                                        </div>
+
+                                        <div class="contact-field">
+
+                                            <label for="contact-message">
+                                                Mensaje
+                                            </label>
+
+                                            <textarea id="contact-message"
+                                                      name="sendermessage"
+                                                      placeholder="Escribe aquí tu mensaje..."
+                                                      required></textarea>
+
+                                        </div>
+
+                                        <button type="submit"
+                                                class="contact-submit">
+                                            ENVIAR CONSULTA
+                                        </button>
+
+                                    </form>
+
+                                    <p class="contact-note">
+                                        El formulario tiene preparada
+                                        su presentación visual. Para recibir
+                                        mensajes reales será necesario
+                                        configurar posteriormente el servicio
+                                        de envío de correos.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- PIE DE PAGINA -->
+                <footer class="contact-footer">
+
+                    <div class="container">
+
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-5 mb20">
+
+                                <h4>STOKLOSA BAU</h4>
+
+                                <p>
+                                    Calefacción, instalaciones sanitarias,
+                                    pisos, pintura y otros trabajos.
+                                </p>
+
+                            </div>
+
+                            <div class="col-lg-7 text-lg-right">
+
+                                <a href="index.html">Inicio</a>
+                                <a href="about.html">Empresa</a>
+                                <a href="portfolio.html">Servicios</a>
+                                <a href="contact.html">Contacto</a>
+
+                                <p class="mt20">
+                                    &copy; STOKLOSA BAU.
+                                    Todos los derechos reservados.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </footer>
+
+            </main>
+
+        </div>
+    </section>
+
+    <!-- VOLVER ARRIBA -->
+    <a href="#" class="back-to-top" id="back-to-top">
+        <i class="icon-chevron-up"></i>
+    </a>
+
+    <!-- JAVASCRIPT -->
+    <script type="text/javascript" src="js/plugins/plugins.js"></script>
+    <script type="text/javascript" src="js/archi.custom.js"></script>
+
+</body>
+</html>

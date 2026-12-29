@@ -1,0 +1,603 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Inicio | STOKLOSA BAU</title>
+
+    <link href="css/plugins/plugins.css" rel="stylesheet">
+    <link href="linearicons/fonts.css" rel="stylesheet">
+    <link rel="stylesheet" href="masterslider/style/masterslider.css">
+    <link rel="stylesheet" href="css/master-slider-custom.css">
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --bau-dark: #192D3B;
+            --bau-blue: #285B70;
+            --bau-gold: #C49A46;
+            --bau-gold-light: #D8B66C;
+            --bau-light: #E7EEF2;
+            --bau-card: #F5F1E8;
+            --bau-text: #596773;
+        }
+
+        .home-intro {
+            background: var(--bau-dark);
+            padding: 85px 30px;
+            text-align: center;
+        }
+
+        .home-intro h2 {
+            color: #ffffff;
+            font-size: 34px;
+            margin-bottom: 22px;
+        }
+
+        .home-intro h2 span {
+            color: var(--bau-gold-light);
+        }
+
+        .home-intro p {
+            color: #e7eef2;
+            font-size: 17px;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto 25px;
+        }
+
+        .home-line {
+            width: 65px;
+            height: 3px;
+            background: var(--bau-gold);
+            margin: 25px auto;
+        }
+
+        .home-services {
+            background: var(--bau-light);
+            padding: 85px 25px;
+        }
+
+        .home-services h2 {
+            color: var(--bau-dark);
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .home-subtitle {
+            color: var(--bau-text);
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .home-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .home-card {
+            background: var(--bau-card);
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 5px 18px rgba(25, 45, 59, 0.10);
+            transition: transform 0.3s ease;
+        }
+
+        .home-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .home-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .home-card-content {
+            padding: 22px;
+            text-align: center;
+        }
+
+        .home-card h3 {
+            color: var(--bau-dark);
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .home-card p {
+            color: var(--bau-text);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .home-button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 25px;
+            background: var(--bau-dark);
+            color: #ffffff !important;
+            border: 1px solid var(--bau-gold);
+            text-decoration: none !important;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .home-button:hover {
+            background: var(--bau-gold);
+            color: var(--bau-dark) !important;
+        }
+
+        .home-cta {
+            background: var(--bau-blue);
+            padding: 65px 25px;
+            text-align: center;
+        }
+
+        .home-cta h2 {
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
+        .home-cta p {
+            color: #e7eef2;
+            font-size: 16px;
+        }
+
+        .home-footer {
+            background: var(--bau-dark);
+            padding: 30px 20px;
+            text-align: center;
+            color: #e7eef2;
+        }
+
+        .home-footer strong {
+            color: var(--bau-gold-light);
+        }
+
+        @media (max-width: 768px) {
+            .home-cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .home-intro h2 {
+                font-size: 27px;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .home-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .home-services,
+            .home-intro {
+                padding: 55px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="preloader">
+        <div id="preloader-inner"></div>
+    </div>
+
+    <header class="mobile-header">
+        <div class="clearfix container">
+            <div class="float-right">
+                <button class="menu-button">
+                    <i class="icon-menu"></i> Menú
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-wrapper">
+        <div class="page-content">
+
+            <aside class="left-nav visible-desktop">
+                <div class="nav-container">
+                    <div class="nav-parent">
+
+                        <div class="row-brand text-center">
+                            <a href="index.html">
+                                <img src="images/logo.jpg"
+                                     alt="Logotipo de STOKLOSA BAU"
+                                     class="brand-logo">
+                            </a>
+                        </div>
+
+                        <div class="row-navbar">
+                            <ul class="list-unstyled verticle-nav">
+                                <li><a class="active" href="index.html">Inicio</a></li>
+                                <li><a href="about.html">Empresa</a></li>
+                                <li><a href="portfolio.html">Servicios</a></li>
+                                <li><a href="contact.html">Contacto</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="row-social text-center">
+                            <ul class="list-inline">
+                                <li class="list-inline-item">
+                                    <a href="#"><i class="fa fa-facebook"></i></a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#"><i class="fa fa-twitter"></i></a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#"><i class="fa fa-linkedin"></i></a>
+                                </li>
+                                <li class="list-inline-item">
+                                    <a href="#"><i class="fa fa-instagram"></i></a>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </aside>
+
+            <main class="main-content">
+
+                <!-- DIAPOSITIVAS PRINCIPALES -->
+
+                <div id="P_masterslider"
+                     class="master-slider-parent ms-parent-id-40"
+                     style="max-width:1200px;">
+
+                    <div id="masterslider" class="master-slider ms-skin-default">
+
+                        <!-- DIAPOSITIVA 1 -->
+
+                        <div class="ms-slide" data-delay="10" data-fill-mode="fill">
+
+                            <img class="ms-layer"
+                                 src="images/slider-images/blank.gif"
+                                 data-src="images/calefaccion.jpg"
+                                 alt="Calefacción"
+                                 data-effect="t(false,n,-1600,n,n,n,n,n,n,n,n,n,n,n,n)"
+                                 data-duration="5500"
+                                 data-delay="300"
+                                 data-ease="easeInOutQuart"
+                                 data-type="image"
+                                 data-offset-x="0"
+                                 data-offset-y="-7"
+                                 data-origin="tl"
+                                 data-position="normal">
+
+                            <img class="ms-layer"
+                                 src="images/slider-images/blank.gif"
+                                 data-src="images/slider-images/slide1-cloud.png"
+                                 alt=""
+                                 data-effect="t(true,n,-280,n,n,n,n,n,n,n,n,n,n,n,n)"
+                                 data-duration="3600"
+                                 data-delay="3150"
+                                 data-ease="easeOutQuint"
+                                 data-type="image"
+                                 data-offset-x="0"
+                                 data-offset-y="-2"
+                                 data-origin="tl"
+                                 data-position="normal">
+
+                            <div class="ms-layer ms-title msp-cn-119-21"
+                                 data-effect="t(true,n,50,-50,n,n,n,n,1.5,1.5,n,n,n,n,n)"
+                                 data-duration="2600"
+                                 data-delay="4112"
+                                 data-ease="easeOutQuint"
+                                 data-offset-x="375"
+                                 data-offset-y="190"
+                                 data-origin="tl"
+                                 data-position="normal"
+                                 data-masked="true">
+                                Soluciones para tu hogar y proyecto
+                            </div>
+
+                            <div class="ms-layer msp-cn-119-22"
+                                 data-effect="t(true,n,60,-60,n,n,n,n,n,n,n,n,n,n,n)"
+                                 data-duration="2100"
+                                 data-delay="4662"
+                                 data-ease="easeOutQuint"
+                                 data-offset-x="460"
+                                 data-offset-y="261"
+                                 data-origin="tl"
+                                 data-position="normal">
+                                Calefacción, climatización e instalaciones sanitarias.
+                            </div>
+
+                            <a href="portfolio.html"
+                               target="_self"
+                               class="ms-layer msp-cn-119-7 btn btn-outline-dark msp-preset-btn-172"
+                               data-effect="t(true,n,70,-70,n,n,n,n,n,n,n,n,n,n,n)"
+                               data-duration="2000"
+                               data-delay="4975"
+                               data-ease="easeOutQuint"
+                               data-type="button"
+                               data-offset-x="535"
+                               data-offset-y="315"
+                               data-origin="tl"
+                               data-position="normal">
+                                CONOCE NUESTROS SERVICIOS
+                            </a>
+
+                        </div>
+
+                        <!-- DIAPOSITIVA 2 -->
+
+                        <div class="ms-slide" data-delay="5" data-fill-mode="fit">
+
+                            <img src="images/slider-images/blank.gif"
+                                 data-src="images/sanitario.jpg"
+                                 alt="Instalaciones sanitarias de STOKLOSA BAU">
+
+                            <div class="ms-layer msp-cn-119-10 text-white"
+                                 data-effect="t(true,n,-100,n,n,n,n,n,n,n,n,n,n,n,n)"
+                                 data-duration="2600"
+                                 data-delay="1650"
+                                 data-ease="easeOutQuint"
+                                 data-offset-x="296"
+                                 data-offset-y="225"
+                                 data-origin="tl"
+                                 data-position="normal">
+                                Reformas e instalaciones
+                            </div>
+
+                            <div class="ms-layer ms-title msp-cn-119-9 text-white"
+                                 data-effect="t(true,150,n,n,n,n,n,n,n,n,n,n,n,n,n)"
+                                 data-duration="2600"
+                                 data-delay="2000"
+                                 data-ease="easeOutQuint"
+                                 data-offset-x="296"
+                                 data-offset-y="257"
+                                 data-origin="tl"
+                                 data-position="normal"
+                                 data-masked="true">
+                                para hogares y negocios
+                            </div>
+
+                            <a href="portfolio.html"
+                               target="_self"
+                               class="ms-layer msp-cn-119-11 btn btn-white-outline msp-preset-btn-173"
+                               data-effect="t(true,n,n,n,n,n,n,n,2,2,n,n,n,n,n)"
+                               data-duration="2600"
+                               data-delay="2500"
+                               data-ease="easeOutQuint"
+                               data-type="button"
+                               data-offset-x="298"
+                               data-offset-y="345"
+                               data-origin="tl"
+                               data-position="normal">
+                                VER SERVICIOS
+                            </a>
+
+                        </div>
+
+                        <!-- DIAPOSITIVA 3 -->
+
+                        <div class="ms-slide" data-delay="5" data-fill-mode="fit">
+
+                            <img src="images/slider-images/blank.gif"
+                                 data-src="images/pisos.jpg"
+                                 alt="Colocación de pisos de STOKLOSA BAU">
+
+                            <div class="ms-layer msp-cn-119-16"
+                                 data-effect="t(true,n,-80,n,n,n,n,n,n,n,n,n,n,n,n)"
+                                 data-duration="3000"
+                                 data-delay="1500"
+                                 data-ease="easeOutQuint"
+                                 data-offset-x="830"
+                                 data-offset-y="227"
+                                 data-origin="tl"
+                                 data-position="normal">
+                                STOKLOSA BAU
+                            </div>
+
+                            <div class="ms-layer ms-title msp-cn-119-14"
+                                 data-effect="t(true,n,60,n,n,n,n,n,n,n,n,n,n,n,n)"
+                                 data-duration="4000"
+                                 data-delay="1600"
+                                 data-ease="easeOutQuint"
+                                 data-offset-x="545"
+                                 data-offset-y="268"
+                                 data-origin="tl"
+                                 data-position="normal"
+                                 data-masked="true">
+                                Construcción y reformas
+                            </div>
+
+                            <a href="contact.html"
+                               target="_self"
+                               class="ms-layer btn btn-white-outline msp-preset-btn-173"
+                               data-effect="t(true,n,n,20,n,n,n,n,0.6,0.6,n,n,n,n,n)"
+                               data-duration="2337"
+                               data-delay="2300"
+                               data-ease="easeOutQuint"
+                               data-type="button"
+                               data-offset-x="880"
+                               data-offset-y="355"
+                               data-origin="tl"
+                               data-position="normal">
+                                CONTACTO
+                            </a>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- PRESENTACIÓN DE LA EMPRESA -->
+
+                <section class="home-intro">
+                    <div class="container">
+
+                        <h2>
+                            Bienvenidos a <span>STOKLOSA BAU</span>
+                        </h2>
+
+                        <div class="home-line"></div>
+
+                        <p>
+                            Ofrecemos soluciones para el hogar y los negocios,
+                            con servicios de calefacción, climatización,
+                            instalaciones sanitarias, colocación de pisos,
+                            pintura y reformas.
+                        </p>
+
+                        <p>
+                            Nuestro objetivo es acompañar cada proyecto
+                            con atención, compromiso y soluciones adaptadas
+                            a las necesidades de cada espacio.
+                        </p>
+
+                        <a href="about.html" class="home-button">
+                            CONOCE NUESTRA EMPRESA
+                        </a>
+
+                    </div>
+                </section>
+
+                <!-- SERVICIOS DESTACADOS -->
+
+                <section class="home-services">
+
+                    <div class="container">
+
+                        <h2>Nuestros servicios</h2>
+
+                        <div class="home-line"></div>
+
+                        <p class="home-subtitle">
+                            Soluciones para mejorar y renovar tus espacios.
+                        </p>
+
+                        <div class="home-cards">
+
+                            <div class="home-card">
+                                <img src="images/calefaccion.jpg"
+                                     alt="Servicio de calefacción">
+
+                                <div class="home-card-content">
+                                    <h3>Calefacción</h3>
+                                    <p>
+                                        Soluciones de calefacción para
+                                        el confort de tu hogar y negocio.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="home-card">
+                                <img src="images/sanitario.jpg"
+                                     alt="Instalaciones sanitarias">
+
+                                <div class="home-card-content">
+                                    <h3>Instalaciones sanitarias</h3>
+                                    <p>
+                                        Instalaciones y soluciones
+                                        para espacios funcionales.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="home-card">
+                                <img src="images/pisos.jpg"
+                                     alt="Colocación de pisos">
+
+                                <div class="home-card-content">
+                                    <h3>Colocación de pisos</h3>
+                                    <p>
+                                        Renovación y acabado de suelos
+                                        para distintos espacios.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="home-card">
+                                <img src="images/pintura.jpg"
+                                     alt="Trabajos de pintura">
+
+                                <div class="home-card-content">
+                                    <h3>Pintura</h3>
+                                    <p>
+                                        Trabajos de pintura para renovar
+                                        y mejorar los ambientes.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="home-card">
+                                <img src="images/trabajo-extra.jpg"
+                                     alt="Otros trabajos y reformas">
+
+                                <div class="home-card-content">
+                                    <h3>Otros trabajos</h3>
+                                    <p>
+                                        Diferentes trabajos y mejoras
+                                        para completar cada proyecto.
+                                    </p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div style="text-align:center; margin-top:45px;">
+                            <a href="portfolio.html" class="home-button">
+                                VER TODOS LOS SERVICIOS
+                            </a>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- CONTACTO -->
+
+                <section class="home-cta">
+                    <div class="container">
+
+                        <h2>¿Tienes un proyecto en mente?</h2>
+
+                        <p>
+                            Estamos aquí para ayudarte a encontrar
+                            soluciones para tu hogar o negocio.
+                        </p>
+
+                        <a href="contact.html" class="home-button">
+                            CONTACTA CON NOSOTROS
+                        </a>
+
+                    </div>
+                </section>
+
+                <!-- PIE DE PÁGINA -->
+
+                <footer class="home-footer">
+                    <p>
+                        <strong>STOKLOSA BAU</strong>
+                        | Construcción, instalaciones y reformas.
+                    </p>
+                    <p>
+                        © STOKLOSA BAU. Todos los derechos reservados.
+                    </p>
+                </footer>
+
+            </main>
+        </div>
+    </section>
+
+    <a href="#" class="back-to-top" id="back-to-top">
+        <i class="icon-chevron-up"></i>
+    </a>
+
+    <script src="js/plugins/plugins.js"></script>
+    <script src="js/archi.custom.js"></script>
+    <script src="masterslider/masterslider.min.js"></script>
+    <script src="js/master-slider-home.js"></script>
+
+</body>
+</html>
